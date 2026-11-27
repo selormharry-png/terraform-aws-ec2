@@ -34,3 +34,8 @@ variable "key_name" {
   default     = null
   description = "Name of an existing EC2 key pair; null means no key pair (no SSH)"
 }
+
+variable "iam_instance_profile" {
+  type    = string
+  default = null
+}

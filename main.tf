@@ -108,6 +108,7 @@ resource "aws_instance" "this" {
   subnet_id              = aws_subnet.public.id
   key_name               = var.key_name
   vpc_security_group_ids = [aws_security_group.ssh.id]
+  iam_instance_profile = var.iam_instance_profile
 
   metadata_options {
     http_tokens = "required" # enforce IMDSv2
